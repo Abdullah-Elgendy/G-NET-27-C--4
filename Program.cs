@@ -200,6 +200,37 @@ namespace G_NET_27_C__4
             //    _ => "Unknown File Type"
             //};
             #endregion
+
+            #region Question: 4
+
+            //Question 04 : Ternary Operator
+            //Rewrite the following using only ternary operators(no if statements):
+
+            //int temperature = 35;
+            //string weatherAdvice;
+
+            //if (temperature < 0)
+            //    weatherAdvice = "Freezing! Stay indoors.";
+            //else if (temperature < 15)
+            //    weatherAdvice = "Cold. Wear a jacket.";
+            //else if (temperature < 25)
+            //    weatherAdvice = "Pleasant weather.";
+            //else if (temperature < 35)
+            //    weatherAdvice = "Warm. Stay hydrated.";
+            //else
+            //    weatherAdvice = "Hot! Avoid sun exposure";
+
+            //Then answer: Is the ternary version more readable? When would you
+            //choose one over the other ?
+
+            //Ternary operator version:
+            //int temperature = 35;
+            //string weatherAdvice = temperature < 0 ? "Freezing! Stay indoors." : temperature < 15 ? "Cold. Wear a jacket." : temperature < 25 ? "Pleasant weather." : temperature < 35 ? "Warm. Stay hydrated." : "Hot! Avoid sun exposure";
+
+            //The Ternary operator version is less readable, especially for multiple conditions like in the previous example.
+            //if-else statements are generally more readable and easier to maintain when dealing with multiple conditions.
+            //while the ternary operator is better suited for simple conditions
+            #endregion
         }
     }
 }
