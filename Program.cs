@@ -1,4 +1,6 @@
-﻿namespace G_NET_27_C__4
+﻿using System.Linq.Expressions;
+
+namespace G_NET_27_C__4
 {
     internal class Program
     {
@@ -129,6 +131,74 @@
 
             //Console.WriteLine($"\nFinal Price: {price} LE");
             //Console.WriteLine($"\nPrice Breakdown: \n{breakdown}");
+            #endregion
+
+            #region Questiton: 3
+            //Question 03: Convert the following if-else chain to:
+            //(a)A traditional switch statement
+            //(b) A switch expression
+            //string fileExtension = ".pdf";
+            //string fileType;
+            //if (fileExtension == ".pdf")
+            //{
+            //    fileType = "PDF Document";
+            //}
+            //else if (fileExtension == ".docx" || fileExtension == ".doc")
+
+            //{
+            //    fileType = "Word Document";
+            //}
+            //else if (fileExtension == ".xlsx" || fileExtension == ".xls")
+            //{ 
+            //    fileType = "Excel Spreadsheet";
+            //} 
+            //else if (fileExtension == ".jpg" || fileExtension == ".png" || fileExtension == ".gif")
+            //{
+            //    fileType = "Image File";
+            //}
+            //else
+            //{
+            //    fileType = "Unknown File Type";
+            //}        
+            //======================================================================================
+
+            //Traditional switch statement:
+            //string fileExtension = ".png";
+            //string fileType;
+            //switch (fileExtension)
+            //{
+            //    case ".pdf":
+            //        fileType = "PDF Document";
+            //        break;
+            //    case ".docx":
+            //    case ".doc":
+            //        fileType = "Word Document";
+            //        break;
+            //    case ".xlsx":
+            //    case ".xls":
+            //        fileType = "Excel Spreadsheet";
+            //        break;
+            //    case ".jpg":
+            //    case ".png":
+            //    case ".gif":
+            //        fileType = "Image File";
+            //        break;
+            //    default:
+            //        fileType = "Unknown File Type";
+            //        break;
+            //}
+
+            //Switch expression:
+            //string fileExtension = ".pdf";
+            //string fileType;
+            //fileType = fileExtension switch
+            //{
+            //    ".pdf" => "PDF Document",
+            //    ".docx" or ".doc" => "Word Document",
+            //    ".xlsx" or ".xls" => "Excel Spreadsheet",
+            //    ".jpg" or ".png" or ".gif" => "Image File",
+            //    _ => "Unknown File Type"
+            //};
             #endregion
         }
     }
